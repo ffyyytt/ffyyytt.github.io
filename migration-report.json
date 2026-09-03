@@ -1,7 +1,7 @@
 {
   "source": "/workspace/scratch/6598e67f3773/upload/PUBLISHED.zip",
   "reference": "/workspace/scratch/6598e67f3773/upload/ffyyytt.github.io-main.zip",
-  "output": "/workspace/scratch/6598e67f3773/deliverables/ffyyytt.github.io-ready",
+  "output": "/workspace/scratch/6598e67f3773/deliverables/ffyyytt.github.io-ready-categorized",
   "settings": {
     "analytics_id": "G-HEFX4ERE73",
     "base_url": "https://ffyyytt.github.io/",
@@ -13,12 +13,44 @@
     "M Competitions.html": "Competitions.html",
     "M Papers.html": "Papers.html"
   },
+  "moved_pages": {
+    "Blogs.html": "blog/index.html",
+    "Brussels.html": "blog/Brussels.html",
+    "duong2024action.html": "papers/duong2024action.html",
+    "duong2024leveraging.html": "papers/duong2024leveraging.html",
+    "duong2024leveraging_1.html": "papers/duong2024leveraging_1.html",
+    "duong2025addressing.html": "papers/duong2025addressing.html",
+    "duong2025scalable.html": "papers/duong2025scalable.html",
+    "duong2026collision.html": "papers/duong2026collision.html",
+    "toofanee2023dfu.html": "papers/toofanee2023dfu.html",
+    "toofanee2023dfuieee.html": "papers/toofanee2023dfuieee.html",
+    "toofanee2023federated.html": "papers/toofanee2023federated.html"
+  },
+  "moved_directories": {
+    "Brussels": "blog/Brussels",
+    "duong2026collision": "papers/duong2026collision"
+  },
+  "hidden_navigation_pages": [
+    "Blogs.html"
+  ],
   "preserved_reference_files": [
     "google9f2d100d3fdad671.html"
   ],
   "changes": {
     "removed_noindex_tags": 34,
-    "renamed_page_link_rewrites": 408,
+    "removed_hidden_navigation_items": 102,
+    "page_link_rewrites": 417,
+    "directory_link_rewrites": 10,
+    "asset_link_rewrites": 68,
+    "nested_page_link_rebases": 505,
+    "deduplicated_root_assets": {
+      "replacements": {
+        "8c6de6e4450b13a123ad2be007815dea.jpg": "1dce35e1bacde929ba1ee2ccccd25ead.jpg"
+      },
+      "removed": [
+        "8c6de6e4450b13a123ad2be007815dea.jpg"
+      ]
+    },
     "google_subpage_link_rewrites": 0,
     "analytics": {
       "added": 34,
@@ -28,11 +60,13 @@
   "unresolved_during_rewrite": [],
   "validation": {
     "content_pages": 35,
-    "assets": 50,
-    "checked_local_links": 1764,
+    "assets": 49,
+    "checked_local_links": 1659,
     "broken_local_links": [],
     "analytics_missing": [],
     "noindex_pages": [],
+    "navigation_missing": [],
+    "hidden_blog_navigation_visible": [],
     "remaining_google_sites_subpages": []
   }
 }

@@ -21,16 +21,6 @@
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/Blogs.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/Brussels.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.64</priority>
-  </url>
-  <url>
     <loc>https://ffyyytt.github.io/CV.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.80</priority>
@@ -121,32 +111,12 @@
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/duong2024action.html</loc>
+    <loc>https://ffyyytt.github.io/blog/Brussels.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/duong2024leveraging.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.64</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/duong2024leveraging_1.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.64</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/duong2025addressing.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.64</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/duong2025scalable.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.64</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/duong2026collision.html</loc>
+    <loc>https://ffyyytt.github.io/blog/</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
@@ -156,22 +126,52 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://ffyyytt.github.io/papers/duong2024action.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/papers/duong2024leveraging.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/papers/duong2024leveraging_1.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/papers/duong2025addressing.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/papers/duong2025scalable.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/papers/duong2026collision.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/papers/toofanee2023dfu.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/papers/toofanee2023dfuieee.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/papers/toofanee2023federated.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
     <loc>https://ffyyytt.github.io/projectM1.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.64</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/toofanee2023dfu.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.64</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/toofanee2023dfuieee.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.64</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/toofanee2023federated.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
