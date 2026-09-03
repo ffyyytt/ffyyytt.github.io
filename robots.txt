@@ -1,1 +1,4 @@
-Sitemap: https://www.ffyyytt.github.io.com/sitemap.xml
+User-agent: *
+Allow: /
+
+Sitemap: https://ffyyytt.github.io/sitemap.xml

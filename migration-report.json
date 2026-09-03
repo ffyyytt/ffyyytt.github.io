@@ -1,0 +1,38 @@
+{
+  "source": "/workspace/scratch/6598e67f3773/upload/PUBLISHED.zip",
+  "reference": "/workspace/scratch/6598e67f3773/upload/ffyyytt.github.io-main.zip",
+  "output": "/workspace/scratch/6598e67f3773/deliverables/ffyyytt.github.io-ready",
+  "settings": {
+    "analytics_id": "G-HEFX4ERE73",
+    "base_url": "https://ffyyytt.github.io/",
+    "google_sites_prefix": "https://sites.google.com/view/duonganhkiet",
+    "home_page": "CV.html",
+    "index_copied_from": "CV.html"
+  },
+  "page_renames": {
+    "M Competitions.html": "Competitions.html",
+    "M Papers.html": "Papers.html"
+  },
+  "preserved_reference_files": [
+    "google9f2d100d3fdad671.html"
+  ],
+  "changes": {
+    "removed_noindex_tags": 34,
+    "renamed_page_link_rewrites": 408,
+    "google_subpage_link_rewrites": 0,
+    "analytics": {
+      "added": 34,
+      "updated": 0
+    }
+  },
+  "unresolved_during_rewrite": [],
+  "validation": {
+    "content_pages": 35,
+    "assets": 50,
+    "checked_local_links": 1764,
+    "broken_local_links": [],
+    "analytics_missing": [],
+    "noindex_pages": [],
+    "remaining_google_sites_subpages": []
+  }
+}
