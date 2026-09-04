@@ -6,17 +6,42 @@
     <priority>1.00</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/AI%20Competitions.html</loc>
+    <loc>https://ffyyytt.github.io/Artificial%20Intelligence/AI%20Competitions/GLRec2021.html</loc>
     <lastmod>2026-09-03</lastmod>
-    <priority>0.80</priority>
+    <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/AI%20Papers.html</loc>
+    <loc>https://ffyyytt.github.io/Artificial%20Intelligence/AI%20Competitions/GLRet2021.html</loc>
     <lastmod>2026-09-03</lastmod>
-    <priority>0.80</priority>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/Artificial%20Intelligence/AI%20Competitions/iBioHash2024.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/Artificial%20Intelligence/AI%20Competitions.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/Artificial%20Intelligence/AI%20Papers.html</loc>
+    <lastmod>2026-09-04</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/Artificial%20Intelligence/Others.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
   </url>
   <url>
     <loc>https://ffyyytt.github.io/Artificial%20Intelligence.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/Blogs.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.80</priority>
   </url>
@@ -26,34 +51,34 @@
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/Competitions.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/ECW2023.html</loc>
+    <loc>https://ffyyytt.github.io/Information%20Security/IS%20Competitions/ECW2023.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/GLRec2021.html</loc>
+    <loc>https://ffyyytt.github.io/Information%20Security/IS%20Competitions/IS%20Competitions.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/GLRet2021.html</loc>
+    <loc>https://ffyyytt.github.io/Information%20Security/IS%20Competitions/SECCOND%20CTF%202023.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/IS%20Competitions.html</loc>
+    <loc>https://ffyyytt.github.io/Information%20Security/IS%20Papers.html</loc>
     <lastmod>2026-09-03</lastmod>
-    <priority>0.80</priority>
+    <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/IS%20Papers.html</loc>
+    <loc>https://ffyyytt.github.io/Information%20Security/NSUCRYPTO2024%20others.html</loc>
     <lastmod>2026-09-03</lastmod>
-    <priority>0.80</priority>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/Information%20Security/Others.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
   </url>
   <url>
     <loc>https://ffyyytt.github.io/Information%20Security.html</loc>
@@ -61,7 +86,12 @@
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/MSThesis.html</loc>
+    <loc>https://ffyyytt.github.io/Math/Competitions.html</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/Math/Papers.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
@@ -71,107 +101,82 @@
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/NSUCRYPTO2024%20others.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.64</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/Others.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/Others_1.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/Papers.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/PhD%20rejection.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.64</priority>
-  </url>
-  <url>
     <loc>https://ffyyytt.github.io/Projects.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/SECCOND%20CTF%202023.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/TensorFlow%20vs%20PytTorch.html</loc>
+    <loc>https://ffyyytt.github.io/Publications/MSThesis.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/blog/Brussels.html</loc>
+    <loc>https://ffyyytt.github.io/Publications/Publications.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/blog/</loc>
+    <loc>https://ffyyytt.github.io/Publications/duong2024action.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/iBioHash2024.html</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://ffyyytt.github.io/papers/duong2024action.html</loc>
+    <loc>https://ffyyytt.github.io/Publications/duong2024leveraging.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/papers/duong2024leveraging.html</loc>
+    <loc>https://ffyyytt.github.io/Publications/duong2025addressing.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/papers/duong2024leveraging_1.html</loc>
+    <loc>https://ffyyytt.github.io/Publications/duong2025scalable.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/papers/duong2025addressing.html</loc>
+    <loc>https://ffyyytt.github.io/Publications/duong2026collision.html</loc>
+    <lastmod>2026-09-04</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/Publications/duong2026image.html</loc>
+    <lastmod>2026-09-04</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://ffyyytt.github.io/Publications/projectM1.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/papers/duong2025scalable.html</loc>
+    <loc>https://ffyyytt.github.io/Publications/toofanee2023dfu.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/papers/duong2026collision.html</loc>
+    <loc>https://ffyyytt.github.io/Publications/toofanee2023dfuieee.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/papers/toofanee2023dfu.html</loc>
+    <loc>https://ffyyytt.github.io/Publications/toofanee2023federated.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/papers/toofanee2023dfuieee.html</loc>
+    <loc>https://ffyyytt.github.io/blog/Brussels/Brussels.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/papers/toofanee2023federated.html</loc>
+    <loc>https://ffyyytt.github.io/blog/PhD%20rejection.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
   <url>
-    <loc>https://ffyyytt.github.io/projectM1.html</loc>
+    <loc>https://ffyyytt.github.io/blog/TensorFlow%20vs%20PytTorch.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.64</priority>
   </url>
