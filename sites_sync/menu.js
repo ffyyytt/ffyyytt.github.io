@@ -1,5 +1,6 @@
 (() => {
   const bar = document.getElementById('mirror-nav');
+  if (!bar) return;
   const buttons = [...bar.querySelectorAll('button')];
   function close(keepMenu = false) {
     for (const b of buttons) {

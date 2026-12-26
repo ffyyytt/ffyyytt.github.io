@@ -1,6 +1,6 @@
 // Only the deployed GitHub Pages hostname can send analytics.
 (() => {
-  if (location.origin !== 'https://ffyyytt.github.io' || window.top !== window.self) return;
+  if (location.pathname.startsWith('/website-preview/') || location.origin !== 'https://ffyyytt.github.io' || window.top !== window.self) return;
   const id = 'G-HEFX4ERE73';
   const key = 'ffyyytt.analytics';
   let enabled = false;

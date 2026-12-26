@@ -80,6 +80,13 @@ def browser_test(root, pages):
                 }""")
                 if issues:
                     errors.append(f"{path.relative_to(root)} at {width}px: {issues}")
+            for detail in root.rglob("*.html"):
+                if 'class="project-home"' not in detail.read_text(encoding="utf8"):
+                    continue
+                page.goto(detail.as_uri(),wait_until="domcontentloaded")
+                require(not page.locator("nav, #mirror-nav").count(), "Menu on "+str(detail))
+                page.locator(".project-home").click()
+                page.wait_for_url((root / "index.html").as_uri())
             print(f"Rendered {len(pages)} pages at {width}px")
             page.goto((root / "index.html").as_uri())
             if width < 1000:

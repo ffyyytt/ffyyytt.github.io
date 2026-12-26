@@ -47,6 +47,8 @@ def build(out, repo=None):
         if key != 'cv':
             destinations.append(canonical)
         body = file.read_text(encoding='utf8')
+        if os.getenv("GITHUB_REPOSITORY","").lower().endswith("/website-preview"):
+            body = body.replace("</head>",'<meta name="robots" content="noindex"></head>',1)
         body = re.sub(r'<link rel="canonical"[^>]*>', '', body)
         body = body.replace("script-src 'self';", "script-src 'self' https://www.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com;")
         body = body.replace('img-src \'self\' data:', 'img-src \'self\' https://*.google-analytics.com https://*.googletagmanager.com data:')

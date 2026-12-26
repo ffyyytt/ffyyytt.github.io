@@ -483,6 +483,8 @@ class Mirror:
                 p.unlink()
         from destination import build as apply_github_settings
         apply_github_settings(self.out)
+        from project import apply_layout
+        apply_layout(self.out)
         files = {
             p.relative_to(self.out).as_posix(): digest(p.read_bytes())
             for p in sorted(self.out.rglob("*"))
